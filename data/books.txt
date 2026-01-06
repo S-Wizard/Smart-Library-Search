@@ -1,0 +1,20 @@
+1|Data Structures|xyz|Education|1|5
+2|Operating System|abc|cs|1|4
+3|Atomic habits|James Clear|Productivity|7|11
+4|Database Management Systems|Raghu Ramakrishnan|Computer Science|3|6
+5|Data Mining Concepts|Jiawei Han|Computer Science|2|5
+6|Deep Learning|Ian Goodfellow|Artificial Intelligence|4|7
+7|Design Patterns|Erich Gamma|Software Engineering|1|8
+8|Digital Electronics|Morris Mano|Electronics|6|10
+8|Digital Electronics|Morris Mano|Electronics|6|10
+9|Operating Systems Concepts|Silberschatz|Computer Science|5|12
+10|Object Oriented Programming|Bjarne Stroustrup|Programming|7|9
+11|Computer Networks|Andrew Tanenbaum|Computer Science|2|11
+12|Clean Code|Robert C. Martin|Software Engineering|4|15
+13|Cyber Security Essentials|Charles Brooks|Cyber Security|3|6
+13|Cyber Security Essentials|Charles Brooks|Cyber Security|3|6
+14|Algorithms Unlocked|Thomas Cormen|Computer Science|5|8
+15|Artificial Intelligence Basics|Stuart Russell|Artificial Intelligence|6|9
+16|Atomic Habits Workbook|James Clear|Productivity|10|5
+17|Data Science Handbook|Field Cady|Data Science|2|7
+18|Discrete Mathematics|Kenneth Rosen|Mathematics|4|6
